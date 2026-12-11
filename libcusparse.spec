@@ -6,7 +6,7 @@
 
 Name:           libcusparse
 Epoch:          1
-Version:        12.9.4.2
+Version:        12.9.8.2
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA Sparse Matrix library (cuSPARSE) library
 License:        CUDA Toolkit
@@ -84,6 +84,9 @@ sed -i \
 %{_libdir}/libcusparse_static.a
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:12.9.8.2-1
+- Update to 12.9.8.2.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:12.9.4.2-1
 - Update to 12.9.4.2.
 
